@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import CurrencySwitcher from "./CurrencySwitcher";
 import { useWishlist } from "@/lib/WishlistContext";
+import { webmailUrl } from "@/lib/site";
 
 const links = [
   { label: "Home", href: "/", id: "" },
@@ -20,9 +21,6 @@ const moreLinks = [
   { label: "Corporate Travel", href: "/groups" },
   { label: "Partners", href: "/partners" },
 ];
-
-// Where staff read their @gtravelsandtours.com mailboxes (Namecheap Private Email webmail).
-const mailLoginUrl = "https://privateemail.com";
 
 export default function Nav() {
   const pathname = usePathname();
@@ -187,7 +185,7 @@ export default function Nav() {
                 </Link>
               ))}
               <a
-                href={mailLoginUrl}
+                href={webmailUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setMoreOpen(false)}
@@ -284,7 +282,7 @@ export default function Nav() {
           </div>
         </div>
         <a
-          href={mailLoginUrl}
+          href={webmailUrl}
           target="_blank"
           rel="noopener noreferrer"
           onClick={() => setOpen(false)}

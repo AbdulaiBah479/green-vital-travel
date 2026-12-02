@@ -56,6 +56,9 @@ export const businessHours = {
 };
 
 // The business's Google Search / Maps knowledge-panel entry.
+// Where staff read their @gtravelsandtours.com mailboxes (Namecheap Private Email webmail).
+export const webmailUrl = "https://privateemail.com";
+
 export const googleBusinessUrl = "https://www.google.com/search?kgmid=%2Fg%2F11nw2fzdgz";
 
 // Opens Google's "write a review" box for the business — shared with customers

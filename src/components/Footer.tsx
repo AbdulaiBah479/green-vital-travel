@@ -42,6 +42,7 @@ const legalLinks = [
   { label: "Privacy Policy", href: "/privacy" },
   { label: "Terms of Service", href: "/terms" },
   { label: "Accessibility", href: "/accessibility" },
+  { label: "Staff Webmail", href: "/webmail" },
 ];
 
 const officeAddress = `${contact.address.street}, ${contact.address.city}, ${contact.address.country}`;
