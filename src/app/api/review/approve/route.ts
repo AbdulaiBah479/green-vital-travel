@@ -106,7 +106,7 @@ export async function POST(request: Request) {
         content: Buffer.from(`${JSON.stringify(updated, null, 2)}\n`, "utf8").toString("base64"),
         sha: file.sha,
         branch,
-        committer: { name: "Green Vital Website", email: "info@gtravelsandtours.com" },
+        committer: { name: "Green Vital Website", email: "enquiries@gtravelsandtours.com" },
       }),
     });
     if (!saved.ok) throw new Error(`write failed (${saved.status})`);
