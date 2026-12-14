@@ -1,6 +1,7 @@
 import SectionDivider from "./SectionDivider";
 import HeroSearchForm from "./HeroSearchForm";
 import HeroSlider from "./HeroSlider";
+import HiringBanner from "./HiringBanner";
 
 const headline = "Discover the world.";
 
@@ -22,6 +23,7 @@ export default function Hero() {
       <div className="absolute inset-0 bg-gradient-to-r from-ink/75 via-ink/15 to-transparent" />
 
       <div className="relative z-10 mx-auto w-full max-w-7xl px-6 pb-24 sm:px-10 sm:pb-28">
+        <HiringBanner />
         <div className="mb-5 flex flex-wrap gap-2 animate-[fadeIn_1s_ease_0.05s_both]">
           {trustChips.map((c) => (
             <span
